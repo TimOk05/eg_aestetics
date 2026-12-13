@@ -1,4 +1,4 @@
-import { prepareRefraction } from './refraction.js';
+import { prepareLightScene } from './light-scene.js';
 
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#site-nav');
@@ -37,4 +37,4 @@ document.addEventListener('pointerdown', event => {
   if (!navigation.contains(event.target) && !menuButton.contains(event.target)) setMenu(false);
 });
 
-prepareRefraction(document.querySelector('.hero-photo'));
+prepareLightScene(document.querySelector('.hero'));

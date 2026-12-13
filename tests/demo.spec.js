@@ -20,9 +20,9 @@ for (const width of [320, 375, 390, 768, 1440]) {
         return image.decode();
       }));
     });
-    await expect(page.locator('h1')).toContainText('about skin.');
+    await expect(page.locator('h1')).toContainText('a new light.');
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width);
-    await expect(page.getByRole('button', { name: 'Replay the water ripple' })).toBeHidden();
+    await expect(page.getByRole('button', { name: 'Replay the light animation' })).toBeHidden();
     await page.addScriptTag({ path: axe });
     const results = await page.evaluate(() => window.axe.run({
       runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21aa'] }
@@ -78,25 +78,30 @@ test('services and booking remain available without JavaScript', async ({ browse
     await page.goto(baseURL);
     await expect(page.getByRole('navigation', { name: 'Main' })).toBeVisible();
     await page.getByRole('link', { name: 'Explore treatments' }).click();
-    await page.locator('summary').filter({ hasText: 'Skin consultation' }).click();
+    await page.locator('.consultation summary').click();
     await expect(page.getByRole('link', { name: 'Find Skin consultation on Fresha' })).toHaveAttribute('href', fresha.href);
   } finally {
     await context.close();
   }
 });
 
-test('the glass ripple replays and gives way to a still image when motion is reduced', async ({ page }) => {
+test('the light animation replays and gives way to still artwork when motion is reduced', async ({ page }) => {
+  await page.clock.install();
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   await page.goto('./');
-  const scene = page.locator('.hero-photo');
-  const replay = page.getByRole('button', { name: 'Replay the water ripple' });
-  await expect(scene).toHaveAttribute('data-refraction', '');
+  const scene = page.locator('.hero');
+  const replay = page.getByRole('button', { name: 'Replay the light animation' });
+  await expect(scene).toHaveAttribute('data-light-motion', '');
   await expect(replay).toBeVisible();
+  const canvas = scene.locator('canvas');
+  await page.clock.fastForward(3000);
+  const settled = await canvas.evaluate(element => element.toDataURL());
   await replay.click();
-  const first = await scene.screenshot();
-  await expect.poll(async () => first.equals(await scene.screenshot())).toBe(false);
+  await page.clock.fastForward(650);
+  expect(await canvas.evaluate(element => element.toDataURL())).not.toBe(settled);
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await expect(scene).not.toHaveAttribute('data-refraction');
+  await expect(scene).not.toHaveAttribute('data-light-motion');
   await expect(replay).toBeHidden();
   await expect(scene.locator('img')).toBeVisible();
+  expect(await canvas.evaluate(element => element.toDataURL())).toBe(settled);
 });

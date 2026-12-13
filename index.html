@@ -4,132 +4,154 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#f6f3ea">
+  <meta name="theme-color" content="#f8f3f1">
   <meta name="description" content="Explore facials, facial massage and skin consultations with Eleonora at EG Aesthetics in Holbrook, Coventry.">
   <meta property="og:title" content="EG Aesthetics | Facials & skin consultations in Coventry">
   <meta property="og:description" content="A guide to your first visit with Eleonora at EG Aesthetics.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_GB">
-  <meta property="og:image" content="https://timok05.github.io/eg_aestetics/assets/facial.webp">
-  <meta property="og:image:alt" content="Illustration of a facial mask being applied with a brush">
+  <meta property="og:image" content="https://timok05.github.io/eg_aestetics/assets/light-study.webp">
+  <meta property="og:image:alt" content="Illustrative portrait lit in peach and violet">
   <title>EG Aesthetics | Facials & skin consultations in Coventry</title>
   <link rel="icon" href="assets/eg-mark.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/bodoni-moda-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script type="module" src="site.js"></script>
 </head>
 <body id="top">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
-    <symbol id="arrow-down" viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6"/></symbol>
+    <symbol id="arrow-down" viewBox="0 0 24 24"><path d="M7 7l10 10m0-10v10H7"/></symbol>
     <symbol id="replay" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 3 7M3 4v7h7"/></symbol>
     <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 10-8 10s-8-5-8-10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.4"/></symbol>
   </svg>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header wrap">
-    <a class="wordmark" href="#top" aria-label="EG Aesthetics, home">
-      <span class="monogram" aria-hidden="true">EG</span><span aria-hidden="true">Aesthetics</span>
-    </a>
-    <button type="button" class="menu-toggle" aria-controls="site-nav" aria-expanded="false" hidden>
-      Menu <span class="menu-lines" aria-hidden="true"></span>
-    </button>
-    <nav id="site-nav" aria-label="Main">
-      <a href="#treatments">Treatments</a>
-      <a href="#eleonora">Meet Eleonora</a>
-      <a href="#visit">Visit</a>
-    </nav>
-    <a class="header-book" href="https://www.fresha.com/a/eg-aesthetics-coventry-164holbrook-lane-cu0nqywo/booking?menu=true&amp;entryPoint=all_offer_book_individual_appointment&amp;allOffer=true" target="_blank" rel="noopener" aria-label="Book on Fresha"><span>Book<span class="booking-platform"> on Fresha</span></span> <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" aria-label="EG Aesthetics, home">
+        <span class="monogram" aria-hidden="true">EG</span><span aria-hidden="true">Aesthetics</span>
+      </a>
+      <button type="button" class="menu-toggle" aria-controls="site-nav" aria-expanded="false" hidden>
+        Menu <span class="menu-lines" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" aria-label="Main">
+        <a href="#treatments">Treatments</a>
+        <a href="#eleonora">Meet Eleonora</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <a class="header-book" href="https://www.fresha.com/a/eg-aesthetics-coventry-164holbrook-lane-cu0nqywo/booking?menu=true&amp;entryPoint=all_offer_book_individual_appointment&amp;allOffer=true" target="_blank" rel="noopener" aria-label="Book on Fresha"><span>Book<span class="booking-platform"> on Fresha</span></span><svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
+    </div>
   </header>
+
   <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow hero-label">Skin studio <span></span> Coventry</p>
-        <h1 id="hero-title">Let’s talk<br><em>about skin.</em></h1>
-        <p class="hero-intro">Facials, facial massage and advanced skin treatments with Eleonora at Bellissimi in Coventry.</p>
-        <a class="button" href="#treatments">Explore treatments <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></a>
-      </div>
-      <figure class="hero-art">
-        <div class="hero-photo">
-          <img id="facial-image" src="assets/facial.webp" srcset="assets/facial-small.webp 640w, assets/facial.webp 1160w"
-            sizes="(max-width: 760px) 92vw, (max-width: 1440px) 52vw, 700px" width="1160" height="1160"
-            fetchpriority="high" alt="A brush spreading a facial mask across a cheek">
-          <canvas class="refraction" aria-hidden="true"></canvas>
-          <span class="lens-rim" aria-hidden="true"></span>
-          <button type="button" class="replay-button" hidden aria-label="Replay the water ripple" title="Replay the water ripple">
-            <svg class="icon" aria-hidden="true"><use href="#replay"/></svg>
-          </button>
-        </div>
-        <figcaption>Illustrative treatment image</figcaption>
+    <section class="hero" aria-labelledby="hero-title">
+      <figure class="hero-photo">
+        <picture>
+          <source media="(max-width: 700px)" srcset="assets/light-study-mobile.webp">
+          <img src="assets/light-study.webp" width="1672" height="941" fetchpriority="high" alt="Illustrative portrait in peach and violet light">
+        </picture>
+        <canvas class="light-canvas" aria-hidden="true"></canvas>
       </figure>
-      <div class="hero-bottom">
-        <a href="#visit"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg> At Bellissimi, Holbrook</a>
-        <span>Independent website concept</span>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-label">Skin studio <span></span> Coventry</p>
+          <h1 id="hero-title">Skin care in<br><em>a new light.</em></h1>
+          <p class="hero-intro">Facials, facial massage and advanced skin treatments with Eleonora at Bellissimi.</p>
+          <a class="button hero-button" href="#treatments">Explore treatments <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></a>
+        </div>
+        <button type="button" class="replay-button" hidden aria-label="Replay the light animation" title="Replay the light animation">
+          <svg class="icon" aria-hidden="true"><use href="#replay"/></svg>
+        </button>
       </div>
     </section>
-    <section class="treatments" id="treatments" tabindex="-1" aria-labelledby="treatments-title">
-      <div class="wrap treatment-grid">
-        <div class="treatment-intro">
-          <p class="eyebrow">The treatment guide</p>
-          <h2 id="treatments-title">Find your<br><em>kind of facial.</em></h2>
-          <p>A hands-on massage, a longer facial or a chance to talk through what’s been bothering you. Here’s what to expect from each.</p>
+    <div class="location-bar">
+      <div class="wrap location-inner">
+        <span><svg class="icon" aria-hidden="true"><use href="#pin"/></svg> At Bellissimi, Holbrook</span>
+        <a href="#visit">Find the studio <svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></a>
+      </div>
+    </div>
+
+    <section class="treatments wrap" id="treatments" tabindex="-1" aria-labelledby="treatments-title">
+      <div class="treatment-intro">
+        <div>
+          <p class="eyebrow section-label">The treatment guide</p>
+          <h2 id="treatments-title">Find your<br><em>starting point.</em></h2>
+        </div>
+        <div class="treatment-aside">
+          <p>A facial with massage, a multi-step treatment or time to talk through what’s on your mind. See what each appointment involves.</p>
           <a class="text-link" href="https://www.fresha.com/a/eg-aesthetics-coventry-164holbrook-lane-cu0nqywo/booking?menu=true&amp;entryPoint=all_offer_book_individual_appointment&amp;allOffer=true" target="_blank" rel="noopener">See the full Fresha menu <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
         </div>
-        <div class="treatment-list">
-          <details name="treatments" open>
-            <summary>
-              <span class="service-name">Facial Massage &amp; Mask</span>
-              <span class="service-length">1 hr</span>
-              <span class="expand" aria-hidden="true"></span>
-            </summary>
-            <div class="service-description">
-              <p><strong>What to expect</strong> An hour-long appointment pairing facial massage with a mask. You’ll find it under Facials on Fresha.</p>
-              <a class="text-link" href="https://www.fresha.com/a/eg-aesthetics-coventry-164holbrook-lane-cu0nqywo/booking?menu=true&amp;entryPoint=all_offer_book_individual_appointment&amp;allOffer=true" target="_blank" rel="noopener">Find Facial Massage &amp; Mask on Fresha <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
-            </div>
-          </details>
-          <details name="treatments">
-            <summary>
-              <span class="service-name">EXO-GLOW Facial</span>
-              <span class="service-length">1 hr 30 min</span>
-              <span class="expand" aria-hidden="true"></span>
-            </summary>
-            <div class="service-description">
-              <p><strong>What to expect</strong> A multi-step facial that combines needling, LED light therapy and electrical muscle stimulation. Speak to Eleonora about the steps and whether they’re suitable for your skin.</p>
-              <a class="text-link" href="https://www.fresha.com/a/eg-aesthetics-coventry-164holbrook-lane-cu0nqywo/booking?menu=true&amp;entryPoint=all_offer_book_individual_appointment&amp;allOffer=true" target="_blank" rel="noopener">Find EXO-GLOW Facial on Fresha <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
-            </div>
-          </details>
-          <details name="treatments" id="consultation">
-            <summary>
-              <span class="service-name">Skin consultation</span>
-              <span class="service-length">45 min</span>
-              <span class="expand" aria-hidden="true"></span>
-            </summary>
-            <div class="service-description">
-              <p><strong>What to expect</strong> Talk through your current skincare, medical history and what you’d like to work on. Eleonora will assess your skin and discuss suitable options with you.</p>
-              <a class="text-link" href="https://www.fresha.com/a/eg-aesthetics-coventry-164holbrook-lane-cu0nqywo/booking?menu=true&amp;entryPoint=all_offer_book_individual_appointment&amp;allOffer=true" target="_blank" rel="noopener">Find Skin consultation on Fresha <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
-            </div>
-          </details>
-        </div>
+      </div>
+
+      <div class="treatment-list">
+        <article class="treatment-card massage">
+          <div class="treatment-image"><img src="assets/massage.webp" width="900" height="676" alt="" loading="lazy"></div>
+          <div class="treatment-card-copy">
+            <div class="treatment-meta"><span>Hands-on facial</span><span>1 hr</span></div>
+            <h3>Facial Massage &amp; Mask</h3>
+            <details name="treatments">
+              <summary>What to expect <span class="sr-only">from Facial Massage &amp; Mask</span><span class="expand" aria-hidden="true"></span></summary>
+              <div class="service-description">
+                <p>An hour-long appointment pairing facial massage with a mask. You’ll find it under Facials on Fresha.</p>
+                <a class="text-link" href="https://www.fresha.com/a/eg-aesthetics-coventry-164holbrook-lane-cu0nqywo/booking?menu=true&amp;entryPoint=all_offer_book_individual_appointment&amp;allOffer=true" target="_blank" rel="noopener">Find Facial Massage &amp; Mask on Fresha <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="treatment-card led">
+          <div class="treatment-image"><img src="assets/led-facial.webp" width="900" height="676" alt="" loading="lazy"></div>
+          <div class="treatment-card-copy">
+            <div class="treatment-meta"><span>Advanced facial</span><span>1 hr 30 min</span></div>
+            <h3>EXO-GLOW Facial</h3>
+            <details name="treatments">
+              <summary>What to expect <span class="sr-only">from EXO-GLOW Facial</span><span class="expand" aria-hidden="true"></span></summary>
+              <div class="service-description">
+                <p>A multi-step facial that combines needling, LED light therapy and electrical muscle stimulation. Ask Eleonora if it’s suitable for your skin.</p>
+                <a class="text-link" href="https://www.fresha.com/a/eg-aesthetics-coventry-164holbrook-lane-cu0nqywo/booking?menu=true&amp;entryPoint=all_offer_book_individual_appointment&amp;allOffer=true" target="_blank" rel="noopener">Find EXO-GLOW Facial on Fresha <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="treatment-card consultation">
+          <div class="treatment-image"><img src="assets/consultation.webp" width="900" height="676" alt="" loading="lazy"></div>
+          <div class="treatment-card-copy">
+            <div class="treatment-meta"><span>One-to-one appointment</span><span>45 min</span></div>
+            <h3>Skin consultation</h3>
+            <details name="treatments">
+              <summary>What to expect <span class="sr-only">from a skin consultation</span><span class="expand" aria-hidden="true"></span></summary>
+              <div class="service-description">
+                <p>Talk through your current skincare, medical history and what you’d like to work on. Eleonora will assess your skin and discuss suitable options with you.</p>
+                <a class="text-link" href="https://www.fresha.com/a/eg-aesthetics-coventry-164holbrook-lane-cu0nqywo/booking?menu=true&amp;entryPoint=all_offer_book_individual_appointment&amp;allOffer=true" target="_blank" rel="noopener">Find Skin consultation on Fresha <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
+              </div>
+            </details>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section class="about wrap" id="eleonora" tabindex="-1" aria-labelledby="about-title">
-      <figure class="about-art">
-        <img src="assets/mask.webp" alt="A facial brush and a glass bowl of face mask on a folded towel" width="780" height="1170" loading="lazy">
-      </figure>
-      <div class="about-copy">
-        <p class="eyebrow">BA (Hons) Aesthetics</p>
-        <h2 id="about-title">Meet <em>Eleonora.</em></h2>
-        <p class="about-lead">A place to ask the questions you have about your skin.</p>
-        <p>Eleonora is the aesthetics practitioner at EG Aesthetics. Alongside facials, her Coventry treatment menu includes options for pigmentation, chemical peels, microneedling and LED light therapy.</p>
-        <a class="text-link" href="https://www.instagram.com/eg_aestetics/" target="_blank" rel="noopener">Find Eleonora on Instagram <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
+    <section class="about" id="eleonora" tabindex="-1" aria-labelledby="about-title">
+      <div class="about-art" aria-hidden="true">
+        <img src="assets/prismatic-glass.webp" alt="" width="900" height="1124" loading="lazy">
+      </div>
+      <div class="wrap about-inner">
+        <div class="about-copy">
+          <p class="eyebrow section-label">BA (Hons) Aesthetics</p>
+          <h2 id="about-title">Meet <em>Eleonora.</em></h2>
+          <p class="about-lead">Bring the questions you have about your skin.</p>
+          <p>Eleonora is the aesthetics practitioner at EG Aesthetics. Alongside facials, her treatment menu includes options for pigmentation, chemical peels, microneedling and LED light therapy.</p>
+          <a class="text-link" href="https://www.instagram.com/eg_aestetics/" target="_blank" rel="noopener">Find Eleonora on Instagram <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
+        </div>
       </div>
     </section>
 
     <section class="visit" id="visit" tabindex="-1" aria-labelledby="visit-title">
       <div class="wrap visit-grid">
         <div>
-          <p class="eyebrow">Holbrook, Coventry</p>
-          <h2 id="visit-title">Plan your visit.</h2>
+          <p class="eyebrow section-label">Holbrook, Coventry</p>
+          <h2 id="visit-title">Plan <em>your visit.</em></h2>
         </div>
         <div class="visit-address">
           <svg class="icon" aria-hidden="true"><use href="#pin"/></svg>
@@ -139,18 +161,21 @@
           </div>
         </div>
         <div class="visit-booking">
-          <p>For current prices and appointment times, check the booking menu on Fresha.</p>
+          <p>Check prices and appointment times in the Fresha booking menu.</p>
           <a class="button" href="https://www.fresha.com/a/eg-aesthetics-coventry-164holbrook-lane-cu0nqywo/booking?menu=true&amp;entryPoint=all_offer_book_individual_appointment&amp;allOffer=true" target="_blank" rel="noopener">Book on Fresha <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
         </div>
       </div>
     </section>
   </main>
-  <footer class="site-footer wrap">
-    <a class="wordmark" href="#top" aria-label="EG Aesthetics, back to top">
-      <span class="monogram" aria-hidden="true">EG</span><span aria-hidden="true">Aesthetics</span>
-    </a>
-    <p>Independent website concept by Tim. Imagery is illustrative.</p>
-    <a class="text-link" href="https://www.instagram.com/eg_aestetics/" target="_blank" rel="noopener">Instagram <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="wordmark" href="#top" aria-label="EG Aesthetics, back to top">
+        <span class="monogram" aria-hidden="true">EG</span><span aria-hidden="true">Aesthetics</span>
+      </a>
+      <p>Independent website concept by Tim. Imagery is illustrative.</p>
+      <a class="text-link" href="https://www.instagram.com/eg_aestetics/" target="_blank" rel="noopener">Instagram <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a>
+    </div>
   </footer>
 </body>
 </html>
